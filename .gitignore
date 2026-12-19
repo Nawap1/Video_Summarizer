@@ -1,11 +1,39 @@
-/venv
-/Saved_Media
-__pycache__
-Phi-3-mini-4k-instruct-q4.gguf
-/models
-.vscode
-sample_audio.mp3
-Modelfile
+# Backend Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
 token.txt
-/node_modules
+
+# Runtime media / models
+Saved_Media/
+models/
+*.gguf
+*.mp3
+*.webm
+*.wav
+*.mp4
+Modelfile
+
+# Frontend Node / Next.js
+app/node_modules/
+app/.next/
+app/out/
+app/next-env.d.ts
+*.tsbuildinfo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
 graphfill.pdf
